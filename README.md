@@ -46,7 +46,7 @@ Free, self-hosted **SEO + GEO** audit dashboard.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,cpp,cs,java,py,js,html,css,php,react,flask,mysql,git,github,npm,vscode,visualstudio,androidstudio,linux,bash&perline=10" alt="Tech stack"/>
+<img src="https://skillicons.dev/icons?i=linux,nix,php,html,css,js,py,react,flask,mysql,git,github,npm,vscode,androidstudio,bash&perline=8" alt="Tech stack"/>
 
 <sub>+ Assembly · JSON · REST APIs</sub>
 
