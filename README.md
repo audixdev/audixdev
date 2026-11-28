@@ -33,8 +33,8 @@ Unofficial driver and daemon for **HP OMEN** hardware on Ubuntu Linux.
 </td>
 <td width="50%" valign="top">
 
-### 🤖 [Beacon](https://github.com/audixdev/beacon)
-Free, self-hosted **SEO + GEO** audit dashboard.
+### 🪙 [Patina](https://github.com/audixdev/Patina)
+A fast, lightweight, **native code editor** that runs VS Code extensions.
 
 </td>
 </tr>
@@ -46,18 +46,8 @@ Free, self-hosted **SEO + GEO** audit dashboard.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=linux,nix,php,html,css,js,py,react,flask,mysql,git,github,npm,vscode,androidstudio,bash&perline=8" alt="Tech stack"/>
+<img src="https://skillicons.dev/icons?i=linux,nix,php,html,css,js,py,rust,react,flask,mysql,git,github,npm,vscode,bash&perline=8" alt="Tech stack"/>
 
 <sub>+ Assembly · JSON · REST APIs</sub>
 
 </div>
-
-## 📈 Activity
-
-<div align="center">
-
-<img width="676" height="614" alt="image" src="https://github.com/user-attachments/assets/a6ea2391-7a6d-411d-ae57-28b97994500c" />
-
-</div>
-
-<div align="center"><sub>Layout made by myself</sub></div>
