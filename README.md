@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&height=140&color=0:20232a,100:0b4a5f&text=audixdev&fontColor=61dafb&fontSize=52&fontAlign=50&fontAlignY=50&stroke=61dafb&strokeWidth=1" alt="audixdev" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=61DAFB&center=true&vCenter=true&width=640&lines=ICT+Software+Developer+student;API-focused+builder;Linux+drivers+%26+tooling" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=61DAFB&center=true&vCenter=true&width=640&lines=ICT+Software+Developer+student;Building+Patina+in+Rust+%F0%9F%A6%80;Making+HP+OMEN+work+on+Linux+%F0%9F%90%A7;%24+cargo+build+--release" alt="Typing SVG"/>
 </a>
 
 <br/>
