@@ -17,8 +17,7 @@
 
 ## 👋 About
 
-🎓 Studying for an **ICT Software Developer** degree
-🌐 Focused on **API projects**, building my own or helping others with theirs
+🎓 Studying for an **ICT Software Developer** degree <br>
 🐧 I like practical tools: drivers, daemons and dashboards
 
 ## 🚀 Building now
