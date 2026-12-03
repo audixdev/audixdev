@@ -22,12 +22,20 @@
 
 ## 🚀 Building now
 
-<table>
+<table width="100%">
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 ### 🔧 [OpenOMEN](https://github.com/openomen)
 Unofficial driver and daemon for **HP OMEN** hardware on Ubuntu Linux.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎥 [Hindsight](https://github.com/audixdev/Hindsight)
+Clipping software exclusively for Linux.
 
 </td>
 <td width="50%" valign="top">
