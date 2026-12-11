@@ -18,36 +18,7 @@
 ## 👋 About
 
 🎓 Studying for an **ICT Software Developer** degree <br>
-🐧 I like practical tools: drivers, daemons and dashboards
-
-## 🚀 Building now
-
-<table width="100%">
-<tr>
-<td colspan="2" valign="top">
-
-### 🔧 [OpenOMEN](https://github.com/openomen)
-Unofficial driver and daemon for **HP OMEN** hardware on Ubuntu Linux.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎥 [Hindsight](https://github.com/audixdev/Hindsight)
-Clipping software exclusively for Linux.
-
-</td>
-<td width="50%" valign="top">
-
-### 🪙 [Patina](https://github.com/audixdev/Patina)
-A fast, lightweight, **native code editor** that runs VS Code extensions.
-
-</td>
-</tr>
-</table>
-
-<sub>…and more behind the scenes.</sub>
+🐧 I like practical tools: drivers, daemons and dashboards even stuff for NixOS
 
 ## 🧰 Toolbox
 
